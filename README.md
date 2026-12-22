@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Teh Yoong Sin | Data-Driven Marathoner
+permalink: /
 ---
 
 # Teh Yoong Sin
