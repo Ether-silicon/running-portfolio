@@ -1,9 +1,3 @@
----
-layout: default
-title: Teh Yoong Sin | Data-Driven Marathoner
-permalink: /
----
-
 # Teh Yoong Sin
 **Data-Driven Marathoner | Sub-3 Finisher | Senior Data Analyst**  
 📍 Kuala Lumpur, Malaysia

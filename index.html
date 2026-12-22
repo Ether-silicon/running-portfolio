@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teh Yoong Sin | Data-Driven Marathoner</title>
+  <meta name="description" content="Athlete portfolio and running resume for Teh Yoong Sin — Data-Driven Marathoner, Sub-3 Finisher (2:58:53 PB), and founder of @pace.architecture." />
+  <meta property="og:title" content="Teh Yoong Sin | Data-Driven Marathoner" />
+  <meta property="og:description" content="Sub-3 Marathoner (2:58:53 PB) · Senior Data Analyst · Founder of @pace.architecture" />
+  <meta property="og:image" content="https://ether-silicon.github.io/running-portfolio/podium.jpg" />
+  <meta property="og:url" content="https://ether-silicon.github.io/running-portfolio/" />
+  <meta property="og:type" content="website" />
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 11mm 14mm 11mm 14mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: #111827;
+      background: #f1f5f9;
+      font-size: 14.5px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .page-shell {
+      max-width: 880px;
+      margin: 32px auto;
+      background: #ffffff;
+      border-radius: 14px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+      border: 1px solid #e2e8f0;
+      padding: 40px 44px;
+    }
+
+    /* Header */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: stretch;
+      gap: 24px;
+      padding-bottom: 20px;
+      border-bottom: 2px solid #0f172a;
+      margin-bottom: 20px;
+    }
+
+    .hero-left {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .hero-tag {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #1d4ed8;
+      margin-bottom: 4px;
+    }
+
+    .hero-name {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #0f172a;
+      line-height: 1.1;
+    }
+
+    .hero-subtitle {
+      font-size: 15px;
+      font-weight: 600;
+      color: #334155;
+      margin-top: 6px;
+    }
+
+    .hero-location {
+      font-size: 13px;
+      color: #64748b;
+      margin-top: 3px;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .contact-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 11px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #1e293b;
+      background: #f8fafc;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .contact-pill:hover {
+      background: #e2e8f0;
+      border-color: #94a3b8;
+      text-decoration: none;
+    }
+
+    .contact-pill.primary {
+      background: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
+    }
+
+    .contact-pill.primary:hover {
+      background: #1e293b;
+      color: #ffffff;
+    }
+
+    .pb-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .pb-card {
+      background: #0f172a;
+      color: #ffffff;
+      border-radius: 8px;
+      padding: 10px 13px;
+    }
+
+    .pb-label {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #94a3b8;
+      font-weight: 600;
+    }
+
+    .pb-val {
+      font-size: 20px;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.2;
+      margin-top: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pb-sub {
+      font-size: 11px;
+      color: #cbd5e1;
+      margin-top: 2px;
+    }
+
+    .pb-sub a {
+      color: #93c5fd;
+    }
+
+    .hero-photo-wrap {
+      width: 185px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #e2e8f0;
+      background: #f1f5f9;
+    }
+
+    .hero-photo {
+      width: 100%;
+      height: 100%;
+      max-height: 235px;
+      object-fit: cover;
+      object-position: center 15%;
+      display: block;
+    }
+
+    /* Quick Profile Grid */
+    .profile-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px 18px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-bottom: 22px;
+      font-size: 13.5px;
+    }
+
+    .profile-item-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #64748b;
+    }
+
+    .profile-item-val {
+      color: #0f172a;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    /* Sections */
+    h2 {
+      font-size: 16px;
+      font-weight: 800;
+      color: #0f172a;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border-left: 4px solid #0f172a;
+      padding-left: 10px;
+      margin-top: 26px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+
+    h3 {
+      font-size: 14px;
+      font-weight: 700;
+      color: #334155;
+      margin-top: 14px;
+      margin-bottom: 8px;
+      break-after: avoid;
+    }
+
+    p {
+      margin-bottom: 10px;
+      color: #1f2937;
+    }
+
+    /* Podium Highlights */
+    .podium-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+
+    .podium-badge {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #1d4ed8;
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-size: 13px;
+    }
+
+    .podium-badge strong {
+      color: #0f172a;
+    }
+
+    /* Tables */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin-bottom: 14px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.2px;
+    }
+
+    thead th {
+      background: #f1f5f9;
+      color: #0f172a;
+      font-weight: 700;
+      text-align: left;
+      padding: 8px 10px;
+      border-top: 2px solid #0f172a;
+      border-bottom: 1px solid #cbd5e1;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    tbody td {
+      padding: 7px 10px;
+      border-bottom: 1px solid #e2e8f0;
+      vertical-align: top;
+    }
+
+    tbody tr:nth-child(even) {
+      background: #f8fafc;
+    }
+
+    td.col-year {
+      width: 60px;
+      color: #475569;
+    }
+
+    td.col-time {
+      width: 85px;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    td.col-place {
+      width: 245px;
+      color: #334155;
+    }
+
+    .link-indicator {
+      font-size: 11px;
+      color: #1d4ed8;
+      margin-left: 3px;
+      opacity: 0.75;
+    }
+
+    /* Social & Partner */
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+      margin-bottom: 16px;
+      font-size: 13.5px;
+    }
+
+    .social-card {
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 9px 13px;
+      background: #ffffff;
+    }
+
+    .social-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #64748b;
+      margin-bottom: 2px;
+    }
+
+    .partner-list {
+      list-style: none;
+      margin-top: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .partner-item {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3.5px solid #0f172a;
+      border-radius: 6px;
+      padding: 10px 14px;
+      font-size: 13.8px;
+    }
+
+    .partner-item strong {
+      color: #0f172a;
+    }
+
+    .cta-box {
+      margin-top: 20px;
+      background: #0f172a;
+      color: #ffffff;
+      border-radius: 8px;
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .cta-text {
+      font-size: 16px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .cta-sub {
+      font-size: 13px;
+      color: #cbd5e1;
+      margin-top: 3px;
+    }
+
+    .cta-link {
+      display: inline-block;
+      background: #ffffff;
+      color: #0f172a;
+      font-weight: 700;
+      font-size: 13.5px;
+      padding: 8px 16px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    .cta-link:hover {
+      background: #e2e8f0;
+      text-decoration: none;
+    }
+
+    .footer-note {
+      margin-top: 18px;
+      padding-top: 12px;
+      border-top: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: #64748b;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 700px) {
+      .page-shell {
+        margin: 0;
+        border-radius: 0;
+        border: none;
+        box-shadow: none;
+        padding: 22px 18px;
+      }
+
+      .hero {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+      }
+
+      .hero-photo-wrap {
+        width: 130px;
+        height: 160px;
+      }
+
+      .pb-strip,
+      .profile-grid,
+      .podium-grid,
+      .social-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cta-box {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .footer-note {
+        flex-direction: column;
+        gap: 4px;
+      }
+    }
+
+    /* Clean 2-Page A4 Print Styles */
+    @media print {
+      body {
+        background: #ffffff;
+        font-size: 9pt;
+        line-height: 1.44;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .page-shell {
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        border: none;
+        box-shadow: none;
+        border-radius: 0;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .page-break {
+        page-break-before: always;
+        break-before: page;
+      }
+
+      .hero {
+        padding-bottom: 12px;
+        margin-bottom: 12px;
+        gap: 18px;
+      }
+
+      .hero-name { font-size: 22pt; }
+      .hero-subtitle { font-size: 9.6pt; }
+      .hero-photo-wrap { width: 138px; }
+      .hero-photo { max-height: 174px; }
+      .pb-val { font-size: 12.5pt; }
+      h2 { font-size: 10.6pt; margin-top: 12px; margin-bottom: 7px; }
+      table { font-size: 8.2pt; }
+      tbody td { padding: 3.6px 7px; }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="page-shell">
+
+    <!-- HERO HEADER -->
+    <header class="hero">
+      <div class="hero-left">
+        <div>
+          <div class="hero-tag">Athlete Portfolio &middot; Road Running</div>
+          <h1 class="hero-name">Teh Yoong Sin</h1>
+          <div class="hero-subtitle">Data-Driven Marathoner | Sub-3 Finisher | Senior Data Analyst</div>
+          <div class="hero-location">Kuala Lumpur, Malaysia</div>
+          <div class="contact-row">
+            <a class="contact-pill" href="mailto:yoongsin.teh@outlook.com">yoongsin.teh@outlook.com</a>
+            <a class="contact-pill" href="https://www.strava.com/athletes/39272426" target="_blank" rel="noopener">Strava</a>
+            <a class="contact-pill" href="https://www.instagram.com/teh.yoong.sin/" target="_blank" rel="noopener">@teh.yoong.sin</a>
+            <a class="contact-pill" href="https://www.instagram.com/pace.architecture/" target="_blank" rel="noopener">@pace.architecture</a>
+            <a class="contact-pill primary no-print" href="Teh_Yoong_Sin_Running_Portfolio.pdf" download>Download PDF &#8595;</a>
+          </div>
+        </div>
+        <div class="pb-strip">
+          <div class="pb-card">
+            <div class="pb-label">Marathon PB (42.2K)</div>
+            <div class="pb-val">2:58:53</div>
+            <div class="pb-sub"><a href="https://api.heyjom.com/4-1/results/score-marathon-2026-by-aia-vitality/participants/4515" target="_blank" rel="noopener">SCORE Marathon 2026 &#8599;</a></div>
+          </div>
+          <div class="pb-card">
+            <div class="pb-label">Half Marathon PB (21.1K)</div>
+            <div class="pb-val">1:26:07</div>
+            <div class="pb-sub"><a href="https://nc.racetigertiming.com/track/index?id=408806b28b034bc08841a2757a1a22fd&partner=000001" target="_blank" rel="noopener">KL Half Marathon 2026 &#8599;</a></div>
+          </div>
+          <div class="pb-card">
+            <div class="pb-label">10KM PB</div>
+            <div class="pb-val">38:35</div>
+            <div class="pb-sub"><a href="https://www.sportsplits.com/races/xtep-10km-time-trial-2026/events/2/results/individuals/1478" target="_blank" rel="noopener">Xtep Time Trial 2026 &#8599;</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <img class="hero-photo" src="podium.jpg" alt="Teh Yoong Sin SCORE Marathon 2026 Podium" />
+      </div>
+    </header>
+
+    <!-- ATHLETE PROFILE SNAPSHOT -->
+    <section class="profile-grid" aria-label="Athlete Profile">
+      <div class="profile-item">
+        <div class="profile-item-label">Primary Running Discipline</div>
+        <div class="profile-item-val">Road Running (Marathon, Half Marathon, 10KM)</div>
+      </div>
+      <div class="profile-item">
+        <div class="profile-item-label">ITRA / UTMB Index</div>
+        <div class="profile-item-val">N/A (Road Running specialist)</div>
+      </div>
+      <div class="profile-item">
+        <div class="profile-item-label">Running Background &amp; Experience</div>
+        <div class="profile-item-val">Competitive marathoner since 2019 &middot; 12 marathons completed (3:56:44 &rarr; 2:58:53)</div>
+      </div>
+      <div class="profile-item">
+        <div class="profile-item-label">Previous / Current Sponsorships</div>
+        <div class="profile-item-val">Independent Athlete (Open to 2027 brand partnerships)</div>
+      </div>
+    </section>
+
+    <!-- PERSONAL INTRODUCTION -->
+    <section>
+      <h2>Personal Introduction: The Athlete &amp; The Architect</h2>
+      <p>I am a competitive marathoner and a Senior Data Analyst. For me, these two worlds are completely intertwined. I approach my marathon training blocks with the exact same rigor I apply to building cloud data architectures—obsessing over high-integrity data, workflow automation, and continuous optimization.</p>
+      <p>I don’t just run miles; I engineer my performance. By integrating my COROS metrics with LLM workflows, I actively analyze my training load, dynamically adjust my workout execution, and continuously refine my pacing strategies based on objective physiological feedback. I founded <a href="https://www.instagram.com/pace.architecture/" target="_blank" rel="noopener">@pace.architecture</a> to bridge this gap, translating raw running metrics into compelling, visual data stories for the community.</p>
+      <p>But the numbers are only half the equation. I run with a profound personal purpose. Every race is a tribute to my late father, and I carry a symbolic black cloth with me across every finish line. Honoring his memory drives my commitment to run for charity, raising awareness and critical support for Hospis Malaysia.</p>
+      <p>It is this precise intersection—relentless data optimization, community impact, and an unwavering emotional drive—that pushes me to the podium.</p>
+    </section>
+
+    <!-- PODIUM FINISHES -->
+    <section>
+      <h2>Race Achievements &amp; Podium Finishes</h2>
+      <div class="podium-grid">
+        <div class="podium-badge"><strong>2nd — Men's Open (FM)</strong> &middot; Royal Klang Marathon 2026 (3:03:54)</div>
+        <div class="podium-badge"><strong>2nd — Men's Open (HM)</strong> &middot; KL Half Marathon 2026 (1:26:07 PB)</div>
+        <div class="podium-badge"><strong>3rd — Men's Open (HM)</strong> &middot; Malaysia Marathon 2026 (1:27:14)</div>
+        <div class="podium-badge"><strong>4th — Men's Open (FM)</strong> &middot; HTM Ipoh 7 Bridges Run 2024 (3:12:03)</div>
+        <div class="podium-badge"><strong>5th — Malaysia Men's Open (FM)</strong> &middot; SCORE Marathon 2026 (2:58:53 PB)</div>
+        <div class="podium-badge"><strong>5th — Men's Open (FM)</strong> &middot; Twincity Marathon 2026 (3:08:24)</div>
+      </div>
+    </section>
+
+    <!-- KEY TARGET RACES 2027 -->
+    <section>
+      <h2>Key Target Races for 2027</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 28%;">Event</th>
+              <th style="width: 17%;">Date</th>
+              <th style="width: 9%;">Dist.</th>
+              <th style="width: 19%;">Location</th>
+              <th style="width: 27%;">Target</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>SCORE Marathon 2027 by AIA Vitality</strong></td>
+              <td>June 2027 <em>(TBC; listed 13 Jun 2027)</em></td>
+              <td>42.2 km</td>
+              <td>Putrajaya, Malaysia</td>
+              <td>Sub-2:55 (PB attempt) &amp; Top 5 Malaysian Men's Open</td>
+            </tr>
+            <tr>
+              <td><strong>IJM Allianz Duo Highway Challenge 2027</strong></td>
+              <td>Early Aug 2027 <em>(TBC)</em></td>
+              <td>42.2 km</td>
+              <td>Subang Jaya / Klang Valley, Malaysia</td>
+              <td>Competitive category / Top 10 Malaysian Men's Open finish</td>
+            </tr>
+            <tr>
+              <td><strong>Kuala Lumpur Standard Chartered Marathon (KLSCM) 2027</strong></td>
+              <td>Early Oct 2027 <em>(TBC)</em></td>
+              <td>42.2 km</td>
+              <td>Dataran Merdeka, Kuala Lumpur, Malaysia</td>
+              <td>Sub-2:55 / Top-tier Malaysian finisher <em>(Run For A Reason — Hospis Malaysia)</em></td>
+            </tr>
+            <tr>
+              <td><strong>Kobe Marathon 2027</strong> <em>(International Target — pending entry)</em></td>
+              <td>Expected Nov 2027 <em>(TBC)</em></td>
+              <td>42.2 km</td>
+              <td>Kobe, Japan</td>
+              <td>Sub-2:52 to Sub-2:55 <em>(international marathon PB block)</em></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="page-break"></div>
+
+    <!-- RECENT COMPETITION RESULTS -->
+    <section>
+      <h2>Recent Competition Results</h2>
+      <h3>Marathon (42.195 KM)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Event</th>
+              <th>Year</th>
+              <th>Time</th>
+              <th>Placement / Category</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="https://api.heyjom.com/4-1/results/score-marathon-2026-by-aia-vitality/participants/4515" target="_blank" rel="noopener">SCORE Marathon 2026 by AIA Vitality</a><span class="link-indicator">&#8599;</span></td>
+              <td class="col-year">2026</td>
+              <td class="col-time"><strong>2:58:53</strong></td>
+              <td class="col-place">5th - Malaysia Men's Open (Sub-3 PB)</td>
+            </tr>
+            <tr>
+              <td><a href="https://results.checkpointspot.asia/myresults.aspx?uid=17036-10940-1-3418852" target="_blank" rel="noopener">Royal Klang Marathon</a><span class="link-indicator">&#8599;</span></td>
+              <td class="col-year">2026</td>
+              <td class="col-time"><strong>3:03:54</strong></td>
+              <td class="col-place">2nd - Men's Open</td>
+            </tr>
+            <tr>
+              <td><a href="https://results.checkpointspot.asia/myresults.aspx?uid=17036-10643-1-1918276" target="_blank" rel="noopener">HTM Ipoh 7 Bridges Marathon</a><span class="link-indicator">&#8599;</span></td>
+              <td class="col-year">2025</td>
+              <td class="col-time"><strong>3:05:16</strong></td>
+              <td class="col-place">6th - Men's Open</td>
+            </tr>
+            <tr>
+              <td><a href="https://results.checkpointspot.asia/myresults.aspx?uid=17036-10727-1-2489416" target="_blank" rel="noopener">Twincity Marathon</a><span class="link-indicator">&#8599;</span></td>
+              <td class="col-year">2026</td>
+              <td class="col-time"><strong>3:08:24</strong></td>
+              <td class="col-place">5th - Men's Open</td>
+            </tr>
+            <tr>
+              <td>Kuala Lumpur Standard Charted Marathon</td>
+              <td class="col-year">2024</td>
+              <td class="col-time"><strong>3:08:44</strong></td>
+              <td class="col-place">Finisher</td>
+            </tr>
+            <tr>
+              <td>Kuala Lumpur Standard Charted Marathon</td>
+              <td class="col-year">2025</td>
+              <td class="col-time"><strong>3:10:04</strong></td>
+              <td class="col-place">Finisher</td>
+            </tr>
+            <tr>
+              <td>HTM Ipoh 7 Bridges Run</td>
+              <td class="col-year">2024</td>
+              <td class="col-time"><strong>3:12:03</strong></td>
+              <td class="col-place">4th - Men's Open</td>
+            </tr>
+            <tr>
+              <td>Kuala Lumpur Standard Charted Marathon</td>
+              <td class="col-year">2023</td>
+              <td class="col-time"><strong>3:24:22</strong></td>
+              <td class="col-place">Finisher</td>
+            </tr>
+            <tr>
+              <td>Penang Bridge International Marathon</td>
+              <td class="col-year">2022</td>
+              <td class="col-time">3:31:45</td>
+              <td class="col-place">Finisher</td>
+            </tr>
+            <tr>
+              <td>Kuala Lumpur Standard Charted Marathon</td>
+              <td class="col-year">2026</td>
+              <td class="col-time">3:37:44</td>
+              <td class="col-place">Finisher</td>
+            </tr>
+            <tr>
+              <td>Penang Bridge International Marathon</td>
+              <td class="col-year">2019</td>
+              <td class="col-time">3:56:44</td>
+              <td class="col-place">Finisher</td>
+            </tr>
+            <tr>
+              <td>Penang Bridge International Marathon</td>
+              <td class="col-year">2023</td>
+              <td class="col-time">4:40:44</td>
+              <td class="col-place">Finisher</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Half Marathon (21.1 KM) &amp; 10KM</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Event</th>
+              <th>Year</th>
+              <th>Time</th>
+              <th>Placement / Category</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="https://nc.racetigertiming.com/track/index?id=408806b28b034bc08841a2757a1a22fd&partner=000001" target="_blank" rel="noopener">KL Half Marathon 2026 Powered By JomRun&reg;</a><span class="link-indicator">&#8599;</span></td>
+              <td class="col-year">2026</td>
+              <td class="col-time"><strong>1:26:07</strong></td>
+              <td class="col-place">2nd - Men's Open (PB)</td>
+            </tr>
+            <tr>
+              <td>Tri State Run (HM)</td>
+              <td class="col-year">2025</td>
+              <td class="col-time">1:27:07</td>
+              <td class="col-place">6th - Men's Open</td>
+            </tr>
+            <tr>
+              <td><a href="https://api.heyjom.com/4-1/results/malaysia-marathon-2026/participants/25917" target="_blank" rel="noopener">Malaysia Marathon 2026</a><span class="link-indicator">&#8599;</span></td>
+              <td class="col-year">2026</td>
+              <td class="col-time"><strong>1:27:14</strong></td>
+              <td class="col-place">3rd - Men's Open</td>
+            </tr>
+            <tr>
+              <td><a href="https://results.checkpointspot.asia/myresults.aspx?uid=17036-10341-1-889295" target="_blank" rel="noopener">Ipoh International Run (HM)</a><span class="link-indicator">&#8599;</span></td>
+              <td class="col-year">2024</td>
+              <td class="col-time"><strong>1:28:32</strong></td>
+              <td class="col-place">10th - Men's Open</td>
+            </tr>
+            <tr>
+              <td><a href="https://www.sportsplits.com/races/xtep-10km-time-trial-2026/events/2/results/individuals/1478" target="_blank" rel="noopener">Xtep Time Trial (10K)</a><span class="link-indicator">&#8599;</span></td>
+              <td class="col-year">2026</td>
+              <td class="col-time"><strong>38:35</strong></td>
+              <td class="col-place">30th (PB)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SOCIAL & COMMUNITY -->
+    <section>
+      <h2>Social Media Profiles &amp; Community (<a href="https://www.instagram.com/pace.architecture/" target="_blank" rel="noopener">PaceArchitecture</a>)</h2>
+      <p>Through my platform, <strong><a href="https://www.instagram.com/pace.architecture/" target="_blank" rel="noopener">PaceArchitecture</a></strong>, I bridge the gap between complex sports science and actionable training strategies—translating marathon qualifying standards, race entry systems, and wearable tech data into structured visual content for the running community.</p>
+      <div class="social-grid">
+        <div class="social-card">
+          <div class="social-label">Personal Instagram</div>
+          <a href="https://www.instagram.com/teh.yoong.sin/" target="_blank" rel="noopener">instagram.com/teh.yoong.sin</a>
+        </div>
+        <div class="social-card">
+          <div class="social-label">Running Data Platform</div>
+          <a href="https://www.instagram.com/pace.architecture/" target="_blank" rel="noopener">instagram.com/pace.architecture</a>
+        </div>
+        <div class="social-card">
+          <div class="social-label">Strava Athlete Profile</div>
+          <a href="https://www.strava.com/athletes/39272426" target="_blank" rel="noopener">strava.com/athletes/39272426</a>
+        </div>
+        <div class="social-card">
+          <div class="social-label">GitHub Repository</div>
+          <a href="https://github.com/Ether-silicon/running-portfolio" target="_blank" rel="noopener">github.com/Ether-silicon/running-portfolio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARTNER -->
+    <section>
+      <h2>Why Partner With Me?</h2>
+      <ul class="partner-list">
+        <li class="partner-item">
+          <strong>1. Data-Driven Storytelling:</strong> I don't just say a shoe feels fast or a watch is accurate. I pull the HRV data, pacing zones, and physiological metrics to show my audience <em>exactly</em> how your product engineers better performance.
+        </li>
+        <li class="partner-item">
+          <strong>2. Targeted Community Engagement:</strong> Through <strong>PaceArchitecture</strong>, I reach an audience that cares deeply about training science, gear tech, and continuous improvement.
+        </li>
+        <li class="partner-item">
+          <strong>3. Authentic Ambassadorship:</strong> From securing 5th place at the SCORE Marathon to my upcoming 2027 campaigns, I represent brands that value both the science of the sport and the emotional drive behind it.
+        </li>
+      </ul>
+    </section>
+
+    <div class="cta-box">
+      <div>
+        <div class="cta-text">Let's build something together.</div>
+        <div class="cta-sub">Open to 2027 brand sponsorships, gear testing, and data-driven running campaigns.</div>
+      </div>
+      <a class="cta-link" href="mailto:yoongsin.teh@outlook.com">yoongsin.teh@outlook.com &rarr;</a>
+    </div>
+
+    <footer class="footer-note">
+      <span>Teh Yoong Sin &middot; Athlete Portfolio</span>
+      <span><a href="https://ether-silicon.github.io/running-portfolio/">ether-silicon.github.io/running-portfolio</a></span>
+    </footer>
+
+  </main>
+
+</body>
+</html>
