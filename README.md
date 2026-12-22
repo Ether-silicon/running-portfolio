@@ -18,15 +18,13 @@
 
 ---
 
-## Personal Introduction: The Athlete & The Architect
+## About Me
 
-I am a competitive marathoner and a Senior Data Analyst. For me, these two worlds are completely intertwined. I approach my marathon training blocks with the exact same rigor I apply to building cloud data architectures—obsessing over high-integrity data, workflow automation, and continuous optimization.
+**Senior Data Analyst & Sub-3 Road Marathoner (2:58:53 PB).** I engineer my training using COROS telemetry and LLM workflows, sharing visual sports-science insights via [@pace.architecture](https://www.instagram.com/pace.architecture/). Every race is a tribute to my late father—carrying a symbolic black cloth across every finish line in support of **Hospis Malaysia**.
 
-I don’t just run miles; I engineer my performance. By integrating my COROS metrics with LLM workflows, I actively analyze my training load, dynamically adjust my workout execution, and continuously refine my pacing strategies based on objective physiological feedback. I founded [@pace.architecture](https://www.instagram.com/pace.architecture/) to bridge this gap, translating raw running metrics into compelling, visual data stories for the community.
-
-But the numbers are only half the equation. I run with a profound personal purpose. Every race is a tribute to my late father, and I carry a symbolic black cloth with me across every finish line. Honoring his memory drives my commitment to run for charity, raising awareness and critical support for Hospis Malaysia.
-
-It is this precise intersection—relentless data optimization, community impact, and an unwavering emotional drive—that pushes me to the podium.
+| Sub-3 Finish (2:58:53 PB) | Running With Purpose | Data-Engineered Pacing |
+|---|---|---|
+| ![Sub-3 Finish](race-finish.jpg) | ![Putrajaya Bridge](race-bridge.jpg) | ![Race Stride](race-stride.jpg) |
 
 ---
 
