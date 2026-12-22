@@ -108,6 +108,7 @@
     .contact-pill {
       display: inline-flex;
       align-items: center;
+      gap: 5px;
       padding: 4px 10px;
       border: 1px solid #cbd5e1;
       border-radius: 6px;
@@ -116,6 +117,36 @@
       color: #1e293b;
       background: #f8fafc;
       transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .icon-svg {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+      display: inline-block;
+    }
+
+    .social-card-row {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .social-icon-wrap {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .social-icon-wrap .icon-svg {
+      width: 15px;
+      height: 15px;
     }
 
     .contact-pill:hover {
@@ -562,7 +593,10 @@
       .hero-subtitle { font-size: 9.2pt; margin-top: 3px; }
       .hero-location { font-size: 8pt; }
       .contact-row { gap: 5px; margin-top: 7px; }
-      .contact-pill { padding: 2px 7px; font-size: 7.5pt; }
+      .contact-pill { padding: 2px 7px; font-size: 7.5pt; gap: 4px; }
+      .icon-svg { width: 10px; height: 10px; }
+      .social-icon-wrap { width: 22px; height: 22px; }
+      .social-icon-wrap .icon-svg { width: 12px; height: 12px; }
       .pb-strip { gap: 7px; margin-top: 9px; }
       .pb-card { padding: 5.5px 8px; }
       .pb-label { font-size: 6.3pt; }
@@ -662,11 +696,26 @@
           <div class="hero-subtitle">Data-Driven Marathoner | Sub-3 Finisher | Senior Data Analyst</div>
           <div class="hero-location">Kuala Lumpur, Malaysia</div>
           <div class="contact-row">
-            <a class="contact-pill" href="mailto:yoongsin.teh@outlook.com">yoongsin.teh@outlook.com</a>
-            <a class="contact-pill" href="https://www.strava.com/athletes/39272426" target="_blank" rel="noopener">Strava</a>
-            <a class="contact-pill" href="https://www.instagram.com/teh.yoong.sin/" target="_blank" rel="noopener">@teh.yoong.sin</a>
-            <a class="contact-pill" href="https://www.instagram.com/pace.architecture/" target="_blank" rel="noopener">@pace.architecture</a>
-            <a class="contact-pill primary no-print" href="Teh_Yoong_Sin_Running_Portfolio.pdf" download>Download PDF &#8595;</a>
+            <a class="contact-pill" href="mailto:yoongsin.teh@outlook.com">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              yoongsin.teh@outlook.com
+            </a>
+            <a class="contact-pill" href="https://www.strava.com/athletes/39272426" target="_blank" rel="noopener">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="#FC4C02" aria-hidden="true"><path d="M15.387 17.944l-2.089-4.116h-3.065L15.387 24l5.15-10.172h-3.066m-7.008-5.599l2.836 5.598h4.172L10.463 0l-7 13.828h4.169"/></svg>
+              Strava
+            </a>
+            <a class="contact-pill" href="https://www.instagram.com/teh.yoong.sin/" target="_blank" rel="noopener">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="#E1306C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              @teh.yoong.sin
+            </a>
+            <a class="contact-pill" href="https://www.instagram.com/pace.architecture/" target="_blank" rel="noopener">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="#E1306C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              @pace.architecture
+            </a>
+            <a class="contact-pill primary no-print" href="Teh_Yoong_Sin_Running_Portfolio.pdf" download>
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download PDF
+            </a>
           </div>
         </div>
         <div class="pb-strip">
@@ -951,20 +1000,48 @@
       <p>Founder of <strong><a href="https://www.instagram.com/pace.architecture/" target="_blank" rel="noopener">@pace.architecture</a></strong>—translating marathon route analytics, pacing telemetry, and sports science into high-signal visual content for runners.</p>
       <div class="social-grid">
         <div class="social-card">
-          <div class="social-label">Personal Instagram</div>
-          <a href="https://www.instagram.com/teh.yoong.sin/" target="_blank" rel="noopener">instagram.com/teh.yoong.sin</a>
+          <div class="social-card-row">
+            <div class="social-icon-wrap">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="#E1306C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+            <div>
+              <div class="social-label">Personal Instagram</div>
+              <a href="https://www.instagram.com/teh.yoong.sin/" target="_blank" rel="noopener">instagram.com/teh.yoong.sin</a>
+            </div>
+          </div>
         </div>
         <div class="social-card">
-          <div class="social-label">Running Data Platform</div>
-          <a href="https://www.instagram.com/pace.architecture/" target="_blank" rel="noopener">instagram.com/pace.architecture</a>
+          <div class="social-card-row">
+            <div class="social-icon-wrap">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="#E1306C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+            <div>
+              <div class="social-label">Running Data Platform</div>
+              <a href="https://www.instagram.com/pace.architecture/" target="_blank" rel="noopener">instagram.com/pace.architecture</a>
+            </div>
+          </div>
         </div>
         <div class="social-card">
-          <div class="social-label">Strava Athlete Profile</div>
-          <a href="https://www.strava.com/athletes/39272426" target="_blank" rel="noopener">strava.com/athletes/39272426</a>
+          <div class="social-card-row">
+            <div class="social-icon-wrap">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="#FC4C02" aria-hidden="true"><path d="M15.387 17.944l-2.089-4.116h-3.065L15.387 24l5.15-10.172h-3.066m-7.008-5.599l2.836 5.598h4.172L10.463 0l-7 13.828h4.169"/></svg>
+            </div>
+            <div>
+              <div class="social-label">Strava Athlete Profile</div>
+              <a href="https://www.strava.com/athletes/39272426" target="_blank" rel="noopener">strava.com/athletes/39272426</a>
+            </div>
+          </div>
         </div>
         <div class="social-card">
-          <div class="social-label">Online Portfolio</div>
-          <a href="https://ether-silicon.github.io/running-portfolio/" target="_blank" rel="noopener">ether-silicon.github.io/running-portfolio</a>
+          <div class="social-card-row">
+            <div class="social-icon-wrap">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div>
+              <div class="social-label">Online Portfolio</div>
+              <a href="https://ether-silicon.github.io/running-portfolio/" target="_blank" rel="noopener">ether-silicon.github.io/running-portfolio</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -990,7 +1067,10 @@
         <div class="cta-text">Let's build something together.</div>
         <div class="cta-sub">Open to 2027 brand sponsorships, gear testing, and data-driven running campaigns.</div>
       </div>
-      <a class="cta-link" href="mailto:yoongsin.teh@outlook.com">yoongsin.teh@outlook.com &rarr;</a>
+      <a class="cta-link" href="mailto:yoongsin.teh@outlook.com" style="display:inline-flex;align-items:center;gap:6px;">
+        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        yoongsin.teh@outlook.com &rarr;
+      </a>
     </div>
 
     <footer class="footer-note">
