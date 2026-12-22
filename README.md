@@ -27,7 +27,7 @@ It is this precise intersection—relentless data optimization, community impact
 
 | Event | Year | Time | Placement/Category |
 |---|---|---|---|
-| [SCORE Marathon](https://api.heyjom.com/4-1/results/score-marathon-2026-by-aia-vitality/participants/4515) | 2026 | **2:58:54** | 5th - Malaysia Men's Open (Sub-3 PB) |
+| [SCORE Marathon 2026 by AIA Vitality](https://api.heyjom.com/4-1/results/score-marathon-2026-by-aia-vitality/participants/4515) | 2026 | **2:58:53** | 5th - Malaysia Men's Open (Sub-3 PB) |
 | [Royal Klang Marathon](https://results.checkpointspot.asia/myresults.aspx?uid=17036-10940-1-3418852) | 2026 | **3:03:54** | 2nd - Men's Open |
 | [HTM Ipoh 7 Bridges Marathon](https://results.checkpointspot.asia/myresults.aspx?uid=17036-10643-1-1918276) | 2025 | **3:05:16** | 6th - Men's Open |
 | [Twincity Marathon](https://results.checkpointspot.asia/myresults.aspx?uid=17036-10727-1-2489416) | 2026 | **3:08:24** | 5th - Men's Open |
@@ -44,9 +44,9 @@ It is this precise intersection—relentless data optimization, community impact
 
 | Event | Year | Time | Placement/Category |
 | :--- | :--- | :--- | :--- |
-| KL Half Marathon 2026 Powered by Jom Run | 2026 | **1:26:04** | 2nd - Men's Open (PB) |
+| [KL Half Marathon 2026 Powered By JomRun®](https://nc.racetigertiming.com/track/index?id=408806b28b034bc08841a2757a1a22fd&partner=000001) | 2026 | **1:26:07** | 2nd - Men's Open (PB) |
 | Tri State Run (HM) | 2025 | 1:27:07 | 6th - Men's Open |
-| Malaysia Marathon| 2026 | **1:27:14** | 3rd - Men's Open |
+| [Malaysia Marathon 2026](https://api.heyjom.com/4-1/results/malaysia-marathon-2026/participants/25917) | 2026 | **1:27:14** | 3rd - Men's Open |
 | [Ipoh International Run (HM)](https://results.checkpointspot.asia/myresults.aspx?uid=17036-10341-1-889295)| 2024 | **1:28:32** | 10th - Men's Open |
 | [Xtep Time Trial (10K)](https://www.sportsplits.com/races/xtep-10km-time-trial-2026/events/2/results/individuals/1478) | 2026 | **38:35** | 30th (PB) |
 
