@@ -26,9 +26,10 @@ It is this precise intersection—relentless data optimization, community impact
 
 | Event | Year | Time | Placement/Category |
 |---|---|---|---|
-| SCORE Marathon | 2026 | **2:58:54** | 5th - Malaysia Men's Open (Sub-3 PB) |
-| HTM Ipoh 7 Bridges Marathon | 2025 | **3:05:16** | 6th - Men's Open |
-| Twincity Marathon | 2026 | **3:08:24** | 5th - Men's Open |
+| [SCORE Marathon](https://api.heyjom.com/4-1/results/score-marathon-2026-by-aia-vitality/participants/4515) | 2026 | **2:58:54** | 5th - Malaysia Men's Open (Sub-3 PB) |
+| [Royal Klang Marathon](https://results.checkpointspot.asia/myresults.aspx?uid=17036-10940-1-3418852) | 2026 | **3:03:54** | 2nd - Men's Open |
+| [HTM Ipoh 7 Bridges Marathon](https://results.checkpointspot.asia/myresults.aspx?uid=17036-10643-1-1918276) | 2025 | **3:05:16** | 6th - Men's Open |
+| [Twincity Marathon](https://results.checkpointspot.asia/myresults.aspx?uid=17036-10727-1-2489416) | 2026 | **3:08:24** | 5th - Men's Open |
 | Kuala Lumpur Standard Charted Marathon | 2024 | **3:08:44** | Finisher |
 | Kuala Lumpur Standard Charted Marathon | 2025 | **3:10:04** | Finisher |
 | HTM Ipoh 7 Bridges Run | 2024 | **3:12:03** | 4th - Men's Open |
@@ -48,7 +49,6 @@ It is this precise intersection—relentless data optimization, community impact
 | [Ipoh International Run (HM)](https://results.checkpointspot.asia/myresults.aspx?uid=17036-10341-1-889295)| 2024 | **1:28:32** | 10th - Men's Open |
 | [Xtep Time Trial (10K)](https://www.sportsplits.com/races/xtep-10km-time-trial-2026/events/2/results/individuals/1478) | 2026 | **38:35** | 30th (PB) |
 
-*(Targeting KLSCM 2026 Men's Open)*
 
 ---
 
